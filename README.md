@@ -1,6 +1,6 @@
 # Algorithms in C++
 
-Nineteen classic algorithms, written to be read, each with its running time and tests.
+Twenty classic algorithms, written to be read, each with its running time and tests.
 
 They began as team coursework in 2021 and 2022. **This version is a 2027 rewrite** that corrects mistakes and turns separate programs into one small library.
 
